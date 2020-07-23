@@ -1,1 +1,0 @@
-The following video tutorial will show you how to use Power Geomtery tool to change inner radius, kfactor or thickness.
